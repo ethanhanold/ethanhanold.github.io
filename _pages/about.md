@@ -9,7 +9,7 @@ profile:
   image: ethan.jpeg
   image_circular: false
 
-selected_papers: false
+selected_papers: true
 social: true
 
 announcements:
@@ -25,10 +25,3 @@ My research interests include scientific machine learning, inverse problems, gen
 
 I received my BS in Mathematics and Computer Science from UW–Madison in 2025.
 
-<h2>
-  <a href="{{ '/publications/' | relative_url }}" style="color: inherit">preprints &amp; publications</a>
-</h2>
-
-<div class="publications">
-  {% bibliography --group_by none %}
-</div>
